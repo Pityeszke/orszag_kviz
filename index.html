@@ -8,10 +8,14 @@
 </head>
 <body>
     <h1>Főváros kitaláló kvíz</h1>
-    <button onclick="jatek_start_gomb()"></button>
-    <div id="orszag_div"></div>
-    <div id="opciok_div"></div>
-    <button onclick="guess_gomb()"></button>
+    <button onclick="jatek_start_gomb()">Start</button>
+    <div id="orszag_div">
+        <img src="" alt="" id="flag">
+        <p id="country-name"></p>
+        <select name="" id="options"></select>
+    </div>
+    <button onclick="checkAnswer()">Talál</button>
+    <p id="pontok">Pontok: </p>
     <script src="java.js"></script>
 </body>
 </html>
