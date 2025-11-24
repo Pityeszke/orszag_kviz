@@ -1,0 +1,24 @@
+img{
+    margin-top: 20px;
+    width: 500px;
+    border: 1px solid black;
+}
+h1{
+    text-align: center;
+}
+button{
+    margin-top: 20px;
+    width: 10%;
+    height: 5%;
+    font-size: large;
+}
+#orszag_div{
+    text-align: center;
+}
+#jatek_start_gomb{
+    margin-left: 45%;
+}
+p{
+    font-size: x-large;
+    text-align: center;
+}
