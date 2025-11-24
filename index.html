@@ -1,17 +1,21 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hu">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Főváros kitaláló kvíz</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <h1>Főváros kitaláló kvíz</h1>
-    <button onclick="jatek_start_gomb()"></button>
-    <div id="orszag_div"></div>
-    <div id="opciok_div"></div>
-    <button onclick="guess_gomb()"></button>
+    <button onclick="jatek_start_gomb()" id="jatek_start_gomb">Start</button>
+    <div id="orszag_div" >
+        <img src="" alt="Zászló" id="flag" >
+        <p id="country-name"></p>
+        <select id="options"></select>
+        <button onclick="nextQuestion()">Tovább</button>
+    </div>
+    <p id="pontok">Pontok: 0</p>
     <script src="java.js"></script>
 </body>
 </html>
